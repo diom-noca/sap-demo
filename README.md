@@ -1,4 +1,4 @@
-# Show a sample SAP Business One order list
+# SAP Business One: update an order status and download the record
 
 The [SAP Business One Integration](https://noca.ai/integrations/sap-business-one/) connects Noca to SAP Business One records and workflows. This demo is a public page with a fictional order list. The same connection can be used from Claude or ChatGPT through the [SAP Business One MCP Server](https://noca.ai/mcp/sap-business-one/).
 
