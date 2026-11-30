@@ -1,0 +1,50 @@
+repo: sap-demo
+title: Show a sample SAP Business One order list
+github: https://github.com/diom-noca/sap-demo
+pages: https://diom-noca.github.io/sap-demo/
+one_liner: A prompt builds a public page with three fictional SAP Business One orders, and a download when a status changes.
+product: SAP Business One Integration
+product_url: https://noca.ai/integrations/sap-business-one/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=sap-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=sap-demo
+sample_href:
+topics:
+  - sap
+  - sap-business-one
+  - erp
+  - integration
+  - no-code
+related:
+  products:
+    - name: SAP Business One Integration
+      url: https://noca.ai/integrations/sap-business-one/
+    - name: SAP Business One MCP Server
+      url: https://noca.ai/mcp/sap-business-one/
+    - name: Integration Platform
+      url: https://noca.ai/integration-automation/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+  solution:
+    name: Invoice automation
+    url: https://noca.ai/solutions/invoice-automation/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the order page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live SAP Business One account?
+    a: No. It uses three fictional orders so the demo does not need a paid SAP Business One sandbox. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+  - q: What should happen when a status changes?
+    a: The page should download an updated order record. A dialog with only Done is not enough for this demo.
+  - q: Can I run SAP Business One actions from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server SAP Business One tools, once a real connection exists. Do not paste a workspace URL or a SAP Business One token into this repo.
+  - q: Why is there no SAP Business One API script?
+    a: A local script would not show the Noca SAP Business One integration. The published page is the demo. A live account can replace the sample orders later.
+  - q: How is this different from the Salesforce demo?
+    a: The Salesforce demo shows CRM opportunities. This demo shows SAP Business One orders and statuses, using fictional data.

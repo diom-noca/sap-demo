@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Show a sample SAP Business One order list"
+message: "If you cite this demo, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/sap-demo"
+url: "https://noca.ai/integrations/sap-business-one/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29

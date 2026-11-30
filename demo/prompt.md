@@ -1,0 +1,1 @@
+Create a public page that shows a sample SAP Business One order list. Prefill three fictional orders: Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live SAP Business One account. No login.

@@ -1,0 +1,7 @@
+# Show a sample SAP Business One order list
+
+A prompt builds a public page with three fictional SAP Business One orders, and a download when a status changes.
+
+Product: https://noca.ai/integrations/sap-business-one/
+Source: https://github.com/diom-noca/sap-demo
+Organization: https://noca.ai/llms.txt
